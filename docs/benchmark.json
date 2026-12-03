@@ -1,0 +1,109 @@
+{
+  "cutoff": "2026-06-01",
+  "n_train_snapshots": 8029,
+  "n_train_events": 2286,
+  "n_test_snapshots": 3724,
+  "n_test_events": 1096,
+  "declared_end": {
+    "mae_h": 14.565362588017663,
+    "median_abs_err_h": 0.5834722222222222,
+    "within_1h": 0.547798066595059,
+    "within_6h": 0.7258324382384532,
+    "coverage80": null,
+    "median_width80_h": null
+  },
+  "climatology": {
+    "mae_h": 14.565362588017663,
+    "median_abs_err_h": 0.5834722222222222,
+    "within_1h": 0.547798066595059,
+    "within_6h": 0.7258324382384532,
+    "coverage80": 0.7763157894736842,
+    "median_width80_h": 20.741833333333318
+  },
+  "model": {
+    "mae_h": 13.029485606206205,
+    "median_abs_err_h": 0.5627167291144151,
+    "within_1h": 0.583780880773362,
+    "within_6h": 0.833780880773362,
+    "coverage80": 0.7897422126745435,
+    "median_width80_h": 5.114508092036108
+  },
+  "pinball_median_h": {
+    "declared_end": 7.282681294008832,
+    "climatology": 7.282681294008832,
+    "model": 6.514742803103102
+  },
+  "late_alert": {
+    "base_rate": 0.09156820622986037,
+    "auc": 0.8058001756236765,
+    "avg_precision": 0.28869166959978504
+  },
+  "early_alert": {
+    "base_rate": 0.29457572502685286,
+    "auc": 0.9155833520425813,
+    "avg_precision": 0.8198559720063054
+  },
+  "late_alert_thresholds": [
+    {
+      "threshold": 0.3,
+      "alerted_share": 0.11949516648764769,
+      "precision": 0.27191011235955054,
+      "recall": 0.3548387096774194
+    },
+    {
+      "threshold": 0.5,
+      "alerted_share": 0.040010741138560686,
+      "precision": 0.348993288590604,
+      "recall": 0.15249266862170088
+    },
+    {
+      "threshold": 0.7,
+      "alerted_share": 0.008861439312567132,
+      "precision": 0.5454545454545454,
+      "recall": 0.05278592375366569
+    }
+  ],
+  "by_lead_time": [
+    {
+      "declared_end_in": "already past",
+      "n": 59,
+      "declared_mae_h": 0.0,
+      "model_mae_h": 0.0,
+      "declared_within_1h": 1.0,
+      "late_share": 0.0
+    },
+    {
+      "declared_end_in": "<6h",
+      "n": 1651,
+      "declared_mae_h": 2.29054613365637,
+      "model_mae_h": 2.2847818001207716,
+      "declared_within_1h": 0.8443367655966081,
+      "late_share": 0.05572380375529982
+    },
+    {
+      "declared_end_in": "6-24h",
+      "n": 1528,
+      "declared_mae_h": 9.931884816753927,
+      "model_mae_h": 7.4819516913930615,
+      "declared_within_1h": 0.293848167539267,
+      "late_share": 0.0824607329842932
+    },
+    {
+      "declared_end_in": "1-3d",
+      "n": 328,
+      "declared_mae_h": 12.052823509485094,
+      "model_mae_h": 12.005832044148386,
+      "declared_within_1h": 0.3871951219512195,
+      "late_share": 0.16463414634146342
+    },
+    {
+      "declared_end_in": ">3d",
+      "n": 158,
+      "declared_mae_h": 198.29412974683544,
+      "model_mae_h": 185.94490221888125,
+      "declared_within_1h": 0.06962025316455696,
+      "late_share": 0.43670886075949367
+    }
+  ],
+  "note": "Only notices that were later closed (final status Inactive) have a known actual end; still-open notices are excluded, so long outages are under-represented."
+}
